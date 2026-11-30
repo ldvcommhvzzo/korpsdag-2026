@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Korpsdag//Digitale uitnodiging//NL
+BEGIN:VTIMEZONE
+TZID:Europe/Brussels
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19960331T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261205@korpsdag.aalst.be
+DTSTAMP:20261129T143000Z
+DTSTART;TZID=Europe/Brussels:20261205T190000
+SUMMARY:Korpsdag 2026 – Plechtig Lof
+LOCATION:Oud stadhuis\, Grote Markt 3\, 9300 Aalst
+DESCRIPTION:Stad Aalst en Hulpverleningszone Zuid-Oost\n\n19.00 uur — Ver
+ zamelen aan het oud stadhuis op de Grote Markt.\n19.15 uur — Optocht naa
+ r de decanale Sint-Martinuskerk.\n19.30 uur — Plechtig Lof in de decanal
+ e Sint-Martinuskerk\, opgeluisterd door deken Vandenholen.
+END:VEVENT
+END:VCALENDAR
