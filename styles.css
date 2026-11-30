@@ -26,7 +26,7 @@ button:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offs
 img{display:block;max-width:100%}
 p,h1,h2,h3{margin:0}
 h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:var(--display-tracking)}
-.hero-date,.day-title,.closing>p{letter-spacing:var(--display-tracking)}
+.day-title,.closing>p{letter-spacing:var(--display-tracking)}
 button:disabled{cursor:default}
 ::selection{color:var(--ivory);background:var(--burgundy)}
 
@@ -150,7 +150,7 @@ button:disabled{cursor:default}
 [data-stage="opening"] .skip-opening{background:#100c0cbf}
 .reveal-stage{
   position:absolute;z-index:1;inset:0;overflow:hidden;
-  background:radial-gradient(ellipse at 50% 48%,#51221d 0%,#2e1415 49%,#120b0c 86%);
+  background:radial-gradient(ellipse at 50% 48%,#7C001F 0%,#540016 55%,#2c000d 100%);
 }
 .reveal-copy{
   position:absolute;z-index:2;left:50%;top:49%;transform:translate(-50%,-50%);
@@ -254,11 +254,11 @@ button:disabled{cursor:default}
   letter-spacing:.12em;text-transform:uppercase;
 }
 .invitation-hero h1{
+  font-weight:700;
   margin:.14em 0 .15em -.045em;
   font-size:clamp(3.6rem,9.5vw,7.5rem);line-height:.91;letter-spacing:var(--title-tracking);
 }
 .invitation-hero h1:focus{outline:none}
-.hero-date{font:italic 400 clamp(1.55rem,3.1vw,2.48rem)/1.13 var(--display)}
 .hero-programme{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
   column-gap:1rem;row-gap:.2rem;
@@ -320,12 +320,12 @@ button:disabled{cursor:default}
 
 .practical{
   color:var(--oxblood);background:#fff;
-  border-top:1px solid var(--antiqueGold);padding-block:clamp(31px,6.5vw,88px) 23px;
+  border-top:1px solid var(--antiqueGold);padding-block:clamp(20px,3vw,42px) 15px;
 }
-.practical .section-heading h2{font-size:clamp(2.55rem,4.5vw,4rem);text-wrap:balance}
-.practical-grid{display:grid;gap:1.6rem clamp(22px,3.2vw,42px);margin-top:clamp(22px,3vw,43px)}
-.practical-grid section{min-width:0;border-top:1px solid var(--soft-rule);padding-top:.8rem}
-.practical-grid h3{font-size:clamp(1.48rem,2.4vw,1.85rem);line-height:1.15;margin-bottom:.5rem}
+.practical .section-heading h2{font-size:clamp(1.95rem,3vw,2.7rem);text-wrap:balance}
+.practical-grid{display:grid;gap:1.05rem clamp(19px,2.5vw,36px);margin-top:clamp(13px,1.8vw,25px)}
+.practical-grid section{min-width:0;border-top:1px solid var(--soft-rule);padding-top:.6rem}
+.practical-grid h3{font-size:clamp(1.35rem,2vw,1.6rem);line-height:1.15;margin-bottom:.3rem}
 .practical-grid ul{list-style:none;margin:0;padding:0}
 .practical-grid a,.practical-grid button{
   display:grid;grid-template-columns:1.05rem minmax(0,1fr);gap:.67rem;align-items:start;min-height:44px;
@@ -345,7 +345,7 @@ button:disabled{cursor:default}
   display:block;width:100%;margin-top:.3rem;border:1px solid var(--antiqueGold);
   padding:.45rem;color:var(--charcoal);background:#fff;font:inherit;
 }
-.return-row{border-top:1px solid var(--soft-rule);margin-top:clamp(22px,3.4vw,42px);padding-top:.45rem}
+.return-row{border-top:1px solid var(--soft-rule);margin-top:clamp(13px,1.5vw,22px);padding-top:.2rem}
 .return-link{
   color:var(--oxblood);background:none;border:none;min-height:44px;padding:.3rem 0;cursor:pointer;
   font-size:.86rem;text-decoration:underline;text-underline-offset:.28em;text-decoration-color:var(--antiqueGold);
@@ -357,7 +357,7 @@ button:disabled{cursor:default}
   .closing{grid-template-columns:minmax(0,1.42fr) minmax(0,1fr)}
   .organizers{justify-content:flex-end}
   .practical-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .practical-grid a,.practical-grid button{min-height:3.75rem;padding-block:.53rem}
+  .practical-grid a,.practical-grid button{min-height:3.15rem;padding-block:.32rem}
 }
 @media (min-width:45rem) and (max-width:60rem){
   .practical-grid h3{min-block-size:2.3em}
@@ -384,7 +384,6 @@ button:disabled{cursor:default}
   .hero-copy{padding:9mm 0}
   .hero-introduction{font-size:8pt}
   .invitation-hero h1{font-size:55pt;margin-block:3mm 4mm}
-  .hero-date{font-size:19pt}
   .program{padding:12mm 0 0}
   .section-heading h2{font-size:32pt}
   .program-grid{
