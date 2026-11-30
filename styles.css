@@ -1,11 +1,12 @@
-@font-face{font-family:Romie;src:url(romie.otf) format("opentype");font-weight:400;font-display:swap}
-@font-face{font-family:Romie;src:url(romie-italic.otf) format("opentype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Editor's Note";src:url(editors-note-regular.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Editor's Note";src:url(editors-note-italic.otf) format("opentype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Editor's Note";src:url(editors-note-bold.otf) format("opentype");font-weight:700;font-display:swap}
 @font-face{font-family:Manrope;src:url(manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Manrope;src:url(manrope-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 
 :root{
   color-scheme:light;
-  --display:Romie,"Times New Roman",serif;
+  --display:"Editor's Note","Times New Roman",serif;
   --display-tracking:.015em;
   --title-tracking:.018em;
   --ui:Manrope,system-ui,sans-serif;
@@ -273,7 +274,7 @@ button:disabled{cursor:default}
 .hero-programme:hover span:first-child{text-decoration-color:currentColor}
 .program{padding-block:clamp(46px,8vw,110px) 0;scroll-margin-top:1rem}
 .section-heading{color:var(--oxblood)}
-.section-heading h2{font-size:clamp(2.9rem,6vw,4.65rem);letter-spacing:.01em;line-height:.94}
+.section-heading h2{font-weight:700;font-size:clamp(2.9rem,6vw,4.65rem);letter-spacing:.01em;line-height:.94}
 .program-grid{margin-top:clamp(19px,3.1vw,44px);border-bottom:1px solid var(--soft-rule)}
 .program-day{
   display:grid;gap:clamp(14px,2vw,26px);
